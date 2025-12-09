@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "optnc-app.backName" . }}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: {{ include "optnc-app.backName" . }}
+  template:
+    metadata:
+      labels:
+        app: {{ include "optnc-app.backName" . }}
+    spec:
+      containers:
+        - name: back
+          image: "{{ .Values.back.image.repo }}/{{ .Values.back.image.name }}:{{ .Values.back.image.tag }}"
+          ports:
+            - containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: {{ include "optnc-app.backName" . }}-config

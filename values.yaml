@@ -1,0 +1,21 @@
+front:
+  image:
+    repo: myregistry/frontend
+    name: optnc-frontend
+    tag: "latest"
+  config:
+    TITLE: "Application OPTNC Front"
+    FEATURE_FLAG: "true"
+
+back:
+  image:
+    repo: myregistry/backend
+    name: optnc-backend
+    tag: "latest"
+  config:
+    DB_HOST: "mysql.default.svc.cluster.local"
+    DB_USER: "root"
+
+ingress:
+  enabled: true
+  host: "myapp.optnc.nc"
