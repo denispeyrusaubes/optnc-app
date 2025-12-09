@@ -3,4 +3,4 @@ name: optnc-app
 description: Déploiement generique front/back OPTNC
 type: application
 version: 0.1.0
-appVersion: "1.0"
+appVersion: "1.1"
