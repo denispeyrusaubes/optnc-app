@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  optnc-app:
+  - apiVersion: v2
+    appVersion: "1.1"
+    created: "2025-12-10T06:03:48.31417+11:00"
+    description: Déploiement generique front/back OPTNC
+    digest: d9b7b1025a9da960115f904a7b0551b32c73cb79a946197ed1bef305b29e2c37
+    name: optnc-app
+    type: application
+    urls:
+    - https://denispeyrusaubes.github.io/optnc-app/optnc-app-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-12-10T06:03:48.312844+11:00"
